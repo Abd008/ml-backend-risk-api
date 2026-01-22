@@ -36,3 +36,7 @@ pip install -r requirements.txt
 python train_model.py
 python app.py
 
+## Notes
+- SQLite database (`predictions.db`) is created at runtime.
+- ML model file is generated using `train_model.py`.
+- Database and model files are not committed to Git.
