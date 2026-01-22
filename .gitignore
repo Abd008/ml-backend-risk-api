@@ -1,0 +1,12 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Database
+predictions.db
+
+# Model files (optional, see note below)
+risk_model.pkl
